@@ -36,6 +36,12 @@
     </li>
     <li class="nav-header text-uppercase">{{ __('firefly.financial_control') }}</li>
     <li class="nav-item">
+        <a title="Record" href="{{ route('record.index') }}" class="nav-link {{ menu_item_active_partial('record.') }}">
+            <em title="Record" class="nav-icon bi bi-journal-check"></em>
+            <p>Record</p>
+        </a>
+    </li>
+    <li class="nav-item">
         <a title="{{ __('firefly.budgets') }}" href="{{ route('budgets.index') }}" class="nav-link {{ menu_item_active_partial('budgets.') }}">
             <em title="{{ __('firefly.budgets') }}" class="nav-icon bi bi-pie-chart"></em>
             <p>
